@@ -1,10 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:7928ca,100:00d4ff&height=140&section=header" width="100%" alt="Dhanish R" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Lobster&size=72&duration=3000&pause=5000&color=FF0080&center=true&vCenter=true&width=800&height=110&lines=Dhanish+R" alt="Dhanish R" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Dancing+Script&weight=700&size=34&duration=2500&pause=2000&color=00D4FF&center=true&vCenter=true&width=800&height=60&lines=Code.+Play.+Repeat." alt="Code. Play. Repeat." />
+<img src="banner.svg" width="100%" alt="Dhanish R. Code. Play. Repeat." />
 
 <img src="https://readme-typing-svg.demolab.com?font=Pacifico&size=30&duration=2500&pause=700&color=FF0080&center=true&vCenter=true&width=800&height=90&lines=Hey+there%2C+welcome+to+my+world%21;I+turn+ideas+into+games" alt="Welcome" />
 
