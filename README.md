@@ -1,31 +1,31 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dhanish%20R&fontSize=60&animation=fadeIn" width="100%" alt="Dhanish R" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0080,50:7928ca,100:00d4ff&height=240&section=header&text=Dhanish%20R&fontSize=70&fontColor=ffffff&animation=twinkling" width="100%" alt="Dhanish R" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Browser+Game+Developer;Python+%7C+C%2B%2B+%7C+JavaScript" alt="Aspiring Software Engineer, browser game developer" />
-
-I enjoy building 3D and multiplayer games that run in the browser.
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=22&duration=2500&pause=700&color=00D4FF&center=true&vCenter=true&width=800&height=66&lines=PLAYER+1%3A+DHANISH;Aspiring+Software+Engineer;I+build+games+you+can+play+in+a+browser;Python+%7C+C%2B%2B+%7C+JavaScript" alt="Aspiring Software Engineer and browser game developer" />
 
 </div>
 
-## 🛠️ Tech stack
+## ⚡ Power-ups
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=python,c,cpp,js,threejs,git,github" alt="Python, C, C++, JavaScript, Three.js, Git, GitHub" />
 </div>
 
-## 🎮 Featured projects
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&size=28&duration=2500&pause=700&color=FF0080&center=true&vCenter=true&width=800&height=84&lines=SELECT+YOUR+GAME;PRESS+PLAY+TO+START" alt="Select your game" />
+</div>
 
-| Project | What it is |
-|---|---|
-| [GameX](https://github.com/Dhanish-2006/GameX) ([play](https://dhanish-2006.github.io/GameX)) | My collection of browser games |
-| [Chamonix Racing](https://github.com/Dhanish-2006/Chamonix-Racing) ([play](https://chamonix-racing.onrender.com)) | 3D multiplayer racing with three.js and Socket.IO |
-| [GTA Open World](https://github.com/Dhanish-2006/gta-open-world) | Open-world browser game with a 3D map and vehicles |
-| [The Last Escape](https://github.com/Dhanish-2006/The-Last-Escape) | First-person 3D horror escape game |
-| [ListenX](https://github.com/Dhanish-2006/ListenX) | Music player website |
+| Level | Game or app | Mission | Start |
+|:---:|---|---|:---:|
+| 🕹️ | [**GameX**](https://github.com/Dhanish-2006/GameX) | My arcade of browser games | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://dhanish-2006.github.io/GameX) |
+| 🏎️ | [**Chamonix Racing**](https://github.com/Dhanish-2006/Chamonix-Racing) | Race friends in 3D with three.js and Socket.IO | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://chamonix-racing.onrender.com) |
+| 🌆 | [**GTA Open World**](https://github.com/Dhanish-2006/gta-open-world) | Explore a 3D map with vehicles | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/gta-open-world) |
+| 👻 | [**The Last Escape**](https://github.com/Dhanish-2006/The-Last-Escape) | First-person 3D horror. Can you get out? | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/The-Last-Escape) |
+| 🎧 | [**ListenX**](https://github.com/Dhanish-2006/ListenX) | Music player website | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/ListenX) |
 
-## 💼 Experience
+## 💼 Side quest completed
 
 **Data Analytics Basics intern, ALO Info-Tech** (15 days): Python and pandas.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:7928ca,100:00d4ff&height=130&section=footer&text=Thanks%20for%20playing!&fontSize=30&fontColor=ffffff&animation=blinking" width="100%" alt="Thanks for playing" />
