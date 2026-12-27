@@ -18,11 +18,11 @@
 
 | Level | Game or app | Mission | Start |
 |:---:|---|---|:---:|
-| 🕹️ | [**GameX**](https://github.com/Dhanish-2006/GameX) | My arcade of browser games | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://dhanish-2006.github.io/GameX) |
-| 🏎️ | [**Chamonix Racing**](https://github.com/Dhanish-2006/Chamonix-Racing) | Race friends in 3D with three.js and Socket.IO | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://chamonix-racing.onrender.com) |
-| 🌆 | [**GTA Open World**](https://github.com/Dhanish-2006/gta-open-world) | Explore a 3D map with vehicles | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/gta-open-world) |
-| 👻 | [**The Last Escape**](https://github.com/Dhanish-2006/The-Last-Escape) | First-person 3D horror. Can you get out? | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/The-Last-Escape) |
-| 🎧 | [**ListenX**](https://github.com/Dhanish-2006/ListenX) | Music player website | [![Code](https://img.shields.io/badge/CODE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/ListenX) |
+| 🕹️ | [![GameX](https://img.shields.io/badge/GAMEX-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/GameX) | ***🔥 One arcade, many games*** | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://dhanish-2006.github.io/GameX) |
+| 🏎️ | [![Chamonix Racing](https://img.shields.io/badge/CHAMONIX_RACING-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/Chamonix-Racing) | ***🏁 Hit the gas and race your friends*** | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://chamonix-racing.onrender.com) |
+| 🌆 | [![GTA Open World](https://img.shields.io/badge/GTA_OPEN_WORLD-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/gta-open-world) | ***🚗 Own the streets in an open world*** | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://github.com/Dhanish-2006/gta-open-world) |
+| 👻 | [![The Last Escape](https://img.shields.io/badge/THE_LAST_ESCAPE-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/The-Last-Escape) | ***💀 Escape... if you dare*** | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://github.com/Dhanish-2006/The-Last-Escape) |
+| 🎧 | [![ListenX](https://img.shields.io/badge/LISTENX-7928ca?style=for-the-badge)](https://github.com/Dhanish-2006/ListenX) | ***🎶 Turn up the volume*** | [![Play](https://img.shields.io/badge/▶_PLAY-ff0080?style=for-the-badge)](https://github.com/Dhanish-2006/ListenX) |
 
 ## 💼 Side quest completed
 
