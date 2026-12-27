@@ -1,19 +1,20 @@
-# Hi, I’m Dhanish R 👋
+<div align="center">
 
-**Aspiring Software Engineer | Browser game developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Dhanish%20R&fontSize=60&animation=fadeIn" width="100%" alt="Dhanish R" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=Aspiring+Software+Engineer;Browser+Game+Developer;Python+%7C+C%2B%2B+%7C+JavaScript" alt="Aspiring Software Engineer, browser game developer" />
 
 I enjoy building 3D and multiplayer games that run in the browser.
 
-## Tech stack
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat&logo=threedotjs&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white)
+## 🛠️ Tech stack
 
-## Featured projects
+<div align="center">
+<img src="https://skillicons.dev/icons?i=python,c,cpp,js,threejs,git,github" alt="Python, C, C++, JavaScript, Three.js, Git, GitHub" />
+</div>
+
+## 🎮 Featured projects
 
 | Project | What it is |
 |---|---|
@@ -23,6 +24,8 @@ I enjoy building 3D and multiplayer games that run in the browser.
 | [The Last Escape](https://github.com/Dhanish-2006/The-Last-Escape) | First-person 3D horror escape game |
 | [ListenX](https://github.com/Dhanish-2006/ListenX) | Music player website |
 
-## Experience
+## 💼 Experience
 
 **Data Analytics Basics intern, ALO Info-Tech** (15 days): Python and pandas.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" alt="" />
